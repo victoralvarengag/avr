@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.tabla {
+    width: 70%;
+    margin: auto;
+}
+.tabla,th,td {
+    border-bottom: 1px #d4c6c6 solid;
+    border-collapse: collapse;
+    line-height: 2.5rem;
+}
+th{
+    height: 2rem;
+    background-color: aquamarine;
+    text-align: left;
+}
+tr:nth-child(event){
+    background-color: aqua;
+}
+tr:hover{
+    background-color: chartreuse;
+}
+.tabla {
+    text-align: center;
+}
